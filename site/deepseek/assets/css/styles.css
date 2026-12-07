@@ -1907,8 +1907,18 @@ h3,
 
 /* ---------- responsive ---------- */
 @media (max-width: 1200px) {
+  .brand__tag {
+    display: none;
+  }
+}
+
+@media (max-width: 1000px) {
   .nav {
     display: none;
+  }
+
+  .brand__tag {
+    display: block;
   }
 
   .header-cta {
