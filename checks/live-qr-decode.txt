@@ -1,0 +1,4 @@
+Живые QR-коды, скачанные с GitHub Pages, 7 декабря 2026:
+landing-qr.png => https://zznnaa-byte.github.io/mamma-pizza/deepseek/
+card-qr.png    => https://zznnaa-byte.github.io/mamma-pizza/deepseek/marina/
+telegram-qr.png => https://t.me/marusik1492 (декодирован с живого сайта)

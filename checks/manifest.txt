@@ -1,5 +1,5 @@
 MAMMA-PIZZA-CREATIVE-01 — состав результата
-Дата: 2026-12-07 19:15 MSK
+Дата: 2026-12-07 19:30 MSK
 
 site/deepseek:
    37200  site/deepseek/assets/css/styles.css
@@ -36,6 +36,19 @@ screenshots:
  2621461  screenshots/landing-desktop-1440.png
   226047  screenshots/landing-mobile-390-hero.png
  1361466  screenshots/landing-mobile-390.png
+  579316  screenshots/published/live-card-desktop-1440-back.png
+  662025  screenshots/published/live-card-desktop-1440.png
+  249019  screenshots/published/live-card-mobile-390-back.png
+  275780  screenshots/published/live-card-mobile-390.png
+ 2622840  screenshots/published/live-landing-desktop-1440.png
+ 1389363  screenshots/published/live-landing-mobile-390.png
+
+checks:
+     350  checks/live-qr-decode.txt
+    1244  checks/live-test-report.txt
+    1923  checks/manifest.txt
+     288  checks/qr-decode.txt
+    1222  checks/test-report.txt
 
 preview:
   735736  preview/mamma-pizza-deepseek-v1-accepted.zip  sha256=54d334c6615f4ec53c32dcabce08f711a9188eb567de7372e4eccf93cd1d1d48

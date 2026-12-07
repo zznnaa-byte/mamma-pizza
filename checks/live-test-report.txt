@@ -1,0 +1,45 @@
+PASS landing 390: HTTP 200
+PASS landing 390: no horizontal scroll
+PASS landing 390: images loaded
+PASS landing 390: fonts loaded
+PASS landing 390: no console errors 
+PASS landing 768: HTTP 200
+PASS landing 768: no horizontal scroll
+PASS landing 768: images loaded
+PASS landing 768: fonts loaded
+PASS landing 768: no console errors 
+PASS landing 1440: HTTP 200
+PASS landing 1440: no horizontal scroll
+PASS landing 1440: images loaded
+PASS landing 1440: fonts loaded
+PASS landing 1440: no console errors 
+PASS live link marina/index.html -> 200
+PASS anchors
+PASS tab pizza
+PASS tab pasta
+PASS tab hot
+PASS tab snacks
+PASS tab tea
+PASS landing QR dialog
+PASS card 390: HTTP 200
+PASS card 390: no horizontal scroll
+PASS card 390: images loaded
+PASS card 390: no console errors 
+PASS card 768: HTTP 200
+PASS card 768: no horizontal scroll
+PASS card 768: images loaded
+PASS card 768: no console errors 
+PASS card 1440: HTTP 200
+PASS card 1440: no horizontal scroll
+PASS card 1440: images loaded
+PASS card 1440: no console errors 
+PASS card flip live
+PASS card QR live
+PASS telegram QR live
+PASS live vCard filename
+PASS live vCard phone
+PASS live vCard site URL
+PASS live share fallback
+PASS live card interactions no errors 
+
+ALL LIVE CHECKS PASSED
