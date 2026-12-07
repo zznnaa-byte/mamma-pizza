@@ -1,48 +1,46 @@
 PASS landing 390: HTTP 200
-PASS landing 390: no horizontal overflow (0)
-PASS landing 390: all images loaded (0 broken)
+PASS landing 390: no horizontal scroll
+PASS landing 390: images loaded
 PASS landing 390: no console errors 
 PASS landing 768: HTTP 200
-PASS landing 768: no horizontal overflow (0)
-PASS landing 768: all images loaded (0 broken)
+PASS landing 768: no horizontal scroll
+PASS landing 768: images loaded
 PASS landing 768: no console errors 
 PASS landing 1440: HTTP 200
-PASS landing 1440: no horizontal overflow (0)
-PASS landing 1440: all images loaded (0 broken)
+PASS landing 1440: no horizontal scroll
+PASS landing 1440: images loaded
 PASS landing 1440: no console errors 
-PASS landing link marina/index.html -> 200
-PASS landing anchors exist (all)
-PASS tab pizza: selected, single visible panel
-PASS tab pasta: selected, single visible panel
-PASS tab hot: selected, single visible panel
-PASS tab snacks: selected, single visible panel
-PASS tab tea: selected, single visible panel
-PASS landing QR dialog opens (assets/qr/landing-qr.png)
-PASS landing QR dialog closes
-PASS landing interactions: no console errors 
+PASS link marina/index.html -> 200
+PASS anchors exist
+PASS tab pizza
+PASS tab pasta
+PASS tab hot
+PASS tab snacks
+PASS tab tea
+PASS landing QR dialog
+PASS landing interactions: 
 PASS card 390: HTTP 200
-PASS card 390: no horizontal overflow (0)
-PASS card 390: all images loaded (0 broken)
+PASS card 390: no horizontal scroll
+PASS card 390: images loaded
 PASS card 390: no console errors 
 PASS card 768: HTTP 200
-PASS card 768: no horizontal overflow (0)
-PASS card 768: all images loaded (0 broken)
+PASS card 768: no horizontal scroll
+PASS card 768: images loaded
 PASS card 768: no console errors 
 PASS card 1440: HTTP 200
-PASS card 1440: no horizontal overflow (0)
-PASS card 1440: all images loaded (0 broken)
+PASS card 1440: no horizontal scroll
+PASS card 1440: images loaded
 PASS card 1440: no console errors 
-PASS card: front active, back inert on load
-PASS card: QR flips to back and manages inert
-PASS card: card QR dialog (../assets/qr/card-qr.png)
-PASS card: Telegram QR dialog (../assets/img/telegram-qr.png)
-PASS card: vCard filename Marina-mama.vcf
-PASS card: vCard phone
-PASS card: vCard includes site URL
-PASS card: vCard includes card URL
-PASS card: vCard Telegram
-PASS card: vCard address
-PASS card: share fallback works (toast: Ссылка на визитку скопирована)
-PASS card: site link ../index.html -> 200
+PASS card front inert state
+PASS card flip + inert
+PASS card QR dialog
+PASS telegram QR dialog
+PASS vCard filename
+PASS vCard phone
+PASS vCard site URL
+PASS vCard card URL
+PASS vCard address
+PASS share fallback
+PASS card interactions no errors
 
 ALL CHECKS PASSED

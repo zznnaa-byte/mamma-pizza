@@ -1,8 +1,8 @@
 MAMMA-PIZZA-CREATIVE-01 — состав результата
-Дата: 2026-12-07 18:53 MSK
+Дата: 2026-12-07 19:12 MSK
 
 site/deepseek:
-   37019  site/deepseek/assets/css/styles.css
+   37088  site/deepseek/assets/css/styles.css
      273  site/deepseek/assets/favicon.svg
     4424  site/deepseek/assets/fonts/Bitter-OFL.txt
     4387  site/deepseek/assets/fonts/Manrope-OFL.txt
@@ -22,20 +22,21 @@ site/deepseek:
     2663  site/deepseek/assets/qr/card-qr.svg
     8496  site/deepseek/assets/qr/landing-qr.png
     2674  site/deepseek/assets/qr/landing-qr.svg
-   27596  site/deepseek/index.html
-   10723  site/deepseek/marina/index.html
+   27604  site/deepseek/index.html
+   10731  site/deepseek/marina/index.html
 
 screenshots:
-562141 card-desktop-1440-back.png
-591320 card-desktop-1440-hero.png
-604459 card-desktop-1440.png
-232705 card-mobile-390-back.png
-234921 card-mobile-390-hero.png
-249654 card-mobile-390.png
-805039 landing-desktop-1440-hero.png
-2509097 landing-desktop-1440.png
-307444 landing-mobile-390-hero.png
-1236604 landing-mobile-390.png
+  579316  screenshots/card-desktop-1440-back.png
+  624905  screenshots/card-desktop-1440-hero.png
+  661974  screenshots/card-desktop-1440.png
+  249019  screenshots/card-mobile-390-back.png
+  241902  screenshots/card-mobile-390-hero.png
+  275780  screenshots/card-mobile-390.png
+  852460  screenshots/landing-desktop-1440-hero.png
+ 2621461  screenshots/landing-desktop-1440.png
+  226047  screenshots/landing-mobile-390-hero.png
+ 1361466  screenshots/landing-mobile-390.png
 
 preview:
-735736 mamma-pizza-deepseek.zip
+  735736  preview/mamma-pizza-deepseek-v1-accepted.zip  sha256=54d334c6615f4ec53c32dcabce08f711a9188eb567de7372e4eccf93cd1d1d48
+  735717  preview/mamma-pizza-deepseek.zip  sha256=bd62840f423d31252e4af709eb5798eace1c0cf96627315bf8f5e57ce6a0f502
