@@ -1,0 +1,6 @@
+QR decode check — 2026-12-07T15:51:46.010Z
+landing-qr 360px: https://zznnaa-byte.github.io/mamma-pizza/deepseek/
+card-qr 360px: https://zznnaa-byte.github.io/mamma-pizza/deepseek/marina/
+telegram-qr 300px: https://t.me/marusik1492
+landing-qr.svg present: true
+card-qr.svg present: true

@@ -1,0 +1,41 @@
+MAMMA-PIZZA-CREATIVE-01 — состав результата
+Дата: 2026-12-07 18:53 MSK
+
+site/deepseek:
+   37019  site/deepseek/assets/css/styles.css
+     273  site/deepseek/assets/favicon.svg
+    4424  site/deepseek/assets/fonts/Bitter-OFL.txt
+    4387  site/deepseek/assets/fonts/Manrope-OFL.txt
+   21120  site/deepseek/assets/fonts/bitter-cyrillic.woff2
+   34156  site/deepseek/assets/fonts/bitter-latin.woff2
+   14368  site/deepseek/assets/fonts/manrope-cyrillic.woff2
+   24436  site/deepseek/assets/fonts/manrope-latin.woff2
+  173482  site/deepseek/assets/img/hall-hero.jpg
+  243940  site/deepseek/assets/img/hall-wide.jpg
+  104319  site/deepseek/assets/img/og.jpg
+   45287  site/deepseek/assets/img/pasta-poster.jpg
+   36361  site/deepseek/assets/img/tea-poster.jpg
+    5511  site/deepseek/assets/img/telegram-qr.png
+    7969  site/deepseek/assets/img/ty-poe.jpg
+    8026  site/deepseek/assets/js/main.js
+    8389  site/deepseek/assets/qr/card-qr.png
+    2663  site/deepseek/assets/qr/card-qr.svg
+    8496  site/deepseek/assets/qr/landing-qr.png
+    2674  site/deepseek/assets/qr/landing-qr.svg
+   27596  site/deepseek/index.html
+   10723  site/deepseek/marina/index.html
+
+screenshots:
+562141 card-desktop-1440-back.png
+591320 card-desktop-1440-hero.png
+604459 card-desktop-1440.png
+232705 card-mobile-390-back.png
+234921 card-mobile-390-hero.png
+249654 card-mobile-390.png
+805039 landing-desktop-1440-hero.png
+2509097 landing-desktop-1440.png
+307444 landing-mobile-390-hero.png
+1236604 landing-mobile-390.png
+
+preview:
+735736 mamma-pizza-deepseek.zip
