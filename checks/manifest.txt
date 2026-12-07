@@ -1,8 +1,8 @@
 MAMMA-PIZZA-CREATIVE-01 — состав результата
-Дата: 2026-12-07 19:12 MSK
+Дата: 2026-12-07 19:15 MSK
 
 site/deepseek:
-   37088  site/deepseek/assets/css/styles.css
+   37200  site/deepseek/assets/css/styles.css
      273  site/deepseek/assets/favicon.svg
     4424  site/deepseek/assets/fonts/Bitter-OFL.txt
     4387  site/deepseek/assets/fonts/Manrope-OFL.txt
@@ -39,4 +39,4 @@ screenshots:
 
 preview:
   735736  preview/mamma-pizza-deepseek-v1-accepted.zip  sha256=54d334c6615f4ec53c32dcabce08f711a9188eb567de7372e4eccf93cd1d1d48
-  735717  preview/mamma-pizza-deepseek.zip  sha256=bd62840f423d31252e4af709eb5798eace1c0cf96627315bf8f5e57ce6a0f502
+  735730  preview/mamma-pizza-deepseek.zip  sha256=6f5cacb6d2ac826e3a9a8e6848d1f2d2a4b4f6767c2b94caa80695659d3dc996
