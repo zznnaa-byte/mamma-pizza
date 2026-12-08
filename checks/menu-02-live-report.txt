@@ -1,0 +1,39 @@
+PASS live 390: HTTP 200
+PASS live 390: no horizontal scroll
+PASS live 390: images loaded
+PASS live 390: no console errors 
+PASS live 390: 22 extras
+PASS live 390: 4 showcase cards
+PASS live review href
+PASS live 768: HTTP 200
+PASS live 768: no horizontal scroll
+PASS live 768: images loaded
+PASS live 768: no console errors 
+PASS live 768: 22 extras
+PASS live 768: 4 showcase cards
+PASS live review href
+PASS live 1440: HTTP 200
+PASS live 1440: no horizontal scroll
+PASS live 1440: images loaded
+PASS live 1440: no console errors 
+PASS live 1440: 22 extras
+PASS live 1440: 4 showcase cards
+PASS live review href
+PASS live tab pizza
+PASS live tab pasta
+PASS live tab hot
+PASS live tab snacks
+PASS live tab tea
+PASS live review QR dialog
+PASS live flyer text 1
+PASS live flyer text 2
+PASS live flyer text QR
+PASS live link marina/index.html -> 200
+PASS live card 390: HTTP 200
+PASS live card 390: no horizontal scroll
+PASS live card 390: no errors
+PASS live card 1440: HTTP 200
+PASS live card 1440: no horizontal scroll
+PASS live card 1440: no errors
+
+ALL LIVE CHECKS PASSED

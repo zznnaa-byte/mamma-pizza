@@ -11,3 +11,6 @@ QR на сайте (assets/qr/review-qr.png) декодирован на 1024, 3
   Title: Reviews of Mama, Moscow, Otkrytoye Highway, 4с1 — Yandex Maps
 
 Кнопка в разделе «Ну как, вкусно?» ведёт на тот же адрес.
+
+Живой QR (https://.../assets/qr/review-qr.png), декодирован на 240 px:
+  https://yandex.ru/maps/org/13772198724/reviews/
