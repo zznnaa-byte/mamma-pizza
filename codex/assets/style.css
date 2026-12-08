@@ -172,3 +172,29 @@ address { font-style:normal; margin-top:15px; }
 @media (prefers-reduced-motion:reduce) {
   *,*::before,*::after { scroll-behavior:auto!important; transition:none!important; }
 }
+
+.menu-addition { margin-top:28px; }
+.menu-addition > h3 { margin-bottom:13px; font-size:clamp(29px,4vw,47px); color:var(--dark-red); }
+.showcase-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+.showcase-grid figure,.ingredient-card { background:var(--insert); border:1px solid var(--line); }
+.showcase-grid img { width:100%; aspect-ratio:1.04; object-fit:cover; object-position:50% 59%; }
+.showcase-grid figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:4px 10px; padding:11px 12px; font-weight:800; }
+.showcase-grid strong,.showcase-grid dd { color:var(--dark-red); white-space:nowrap; }
+.showcase-grid figcaption.drinks-caption { display:block; }
+.drinks-caption dl { font-size:15px; font-weight:400; margin-top:5px; }
+.drinks-caption dl div { display:grid; grid-template-columns:1fr auto; align-items:baseline; gap:4px 6px; padding:3px 0; }
+.drinks-caption dd { font-weight:800; }
+.ingredient-card > summary { padding:8px 17px; }
+.ingredients-grid { border-top:1px solid var(--line); }
+.ingredients-grid dt small { white-space:nowrap; color:var(--muted); font-size:.84em; }
+.review-section { margin-top:0; }
+.review-section h2 { margin-bottom:15px; }
+.review-section p + p { margin-top:6px; }
+.review-section figcaption { font-size:14px; font-weight:700; }
+
+@media (max-width:1024px) {
+  .showcase-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media (max-width:380px) {
+  .showcase-grid { grid-template-columns:1fr; }
+}
