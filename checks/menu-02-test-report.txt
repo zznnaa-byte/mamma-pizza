@@ -1,0 +1,44 @@
+PASS landing 390: HTTP 200
+PASS landing 390: no horizontal scroll
+PASS landing 390: images loaded
+PASS landing 390: no console errors 
+PASS landing 390: 22 extras rows
+PASS landing 390: 4 showcase cards
+PASS landing 390: reviews QR
+PASS landing 768: HTTP 200
+PASS landing 768: no horizontal scroll
+PASS landing 768: images loaded
+PASS landing 768: no console errors 
+PASS landing 768: 22 extras rows
+PASS landing 768: 4 showcase cards
+PASS landing 768: reviews QR
+PASS landing 1440: HTTP 200
+PASS landing 1440: no horizontal scroll
+PASS landing 1440: images loaded
+PASS landing 1440: no console errors 
+PASS landing 1440: 22 extras rows
+PASS landing 1440: 4 showcase cards
+PASS landing 1440: reviews QR
+PASS link marina/index.html -> 200
+PASS anchors exist
+PASS tab pizza still works
+PASS tab pasta still works
+PASS tab hot still works
+PASS tab snacks still works
+PASS tab tea still works
+PASS review href https://yandex.ru/maps/org/13772198724/reviews/
+PASS review QR asset
+PASS flyer text 1
+PASS flyer text 2
+PASS flyer text 3
+PASS review QR dialog opens
+PASS reviews button not clipped
+PASS reviews no horizontal overflow
+PASS card 390: HTTP 200
+PASS card 390: no horizontal scroll
+PASS card 390: no errors
+PASS card 1440: HTTP 200
+PASS card 1440: no horizontal scroll
+PASS card 1440: no errors
+
+ALL CHECKS PASSED

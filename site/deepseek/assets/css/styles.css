@@ -1905,6 +1905,284 @@ h3,
   cursor: pointer;
 }
 
+/* ---------- menu-02: showcase, extras, reviews ---------- */
+.section-head__aside a {
+  color: var(--red);
+  font-weight: 700;
+  border-bottom: 1px solid var(--red-line);
+}
+
+.showcase__grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 14px;
+}
+
+.showcase__card {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--red-line);
+  border-radius: 22px;
+  background: var(--paper);
+}
+
+.showcase__card--wide {
+  grid-column: span 7;
+}
+
+.showcase__card--drinks {
+  grid-column: span 5;
+}
+
+.showcase__photo {
+  overflow: hidden;
+  background: #e9ded0;
+}
+
+.showcase__photo img {
+  width: 100%;
+  height: clamp(240px, 30vw, 430px);
+  object-fit: cover;
+}
+
+.showcase__card--wide .showcase__photo img {
+  height: clamp(240px, 38vw, 520px);
+  object-position: center 30%;
+}
+
+.showcase__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 22px 24px 24px;
+}
+
+.showcase__tag {
+  font-size: 11.5px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.showcase__body h3 {
+  margin: 8px 0 10px;
+  font-size: 30px;
+  line-height: 1.05;
+}
+
+.showcase__pricelabel {
+  margin-top: 10px;
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.showcase__price {
+  margin-top: 4px;
+  font-family: var(--serif);
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--red);
+}
+
+.showcase__note {
+  margin-top: 8px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* extras */
+.extras {
+  background: var(--cream);
+}
+
+.extras__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.extras__group {
+  padding: 24px 26px;
+  border: 1px solid var(--red-line);
+  border-radius: 20px;
+  background: var(--paper);
+}
+
+.extras__group h3 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.extras__row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 46px 70px;
+  gap: 10px;
+  align-items: baseline;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.extras__row:last-child {
+  border-bottom: 0;
+}
+
+.extras__name {
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.extras__weight {
+  font-size: 15px;
+  color: var(--muted);
+  text-align: right;
+  white-space: nowrap;
+}
+
+.extras__price {
+  font-family: var(--serif);
+  font-size: 21px;
+  font-weight: 800;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* reviews */
+.reviews {
+  position: relative;
+  overflow: hidden;
+  background: var(--red);
+  color: var(--cream);
+}
+
+.reviews::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(70% 80% at 90% 0%, rgba(255, 220, 190, 0.16), transparent 60%);
+  pointer-events: none;
+}
+
+.reviews__grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(36px, 6vw, 80px);
+  align-items: center;
+}
+
+.reviews .kicker {
+  color: rgba(245, 237, 225, 0.8);
+}
+
+.reviews h2 {
+  margin: 14px 0 0;
+  color: var(--cream);
+  font-size: clamp(44px, 6vw, 82px);
+  line-height: 0.95;
+}
+
+.reviews__lead {
+  margin-top: 22px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.reviews__text {
+  max-width: 40ch;
+  margin-top: 12px;
+  font-size: 18px;
+  line-height: 1.5;
+  color: rgba(245, 237, 225, 0.82);
+}
+
+.reviews__cta-text {
+  margin-top: 18px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.reviews__copy {
+  min-width: 0;
+}
+
+.reviews__copy .btn {
+  margin-top: 22px;
+}
+
+.reviews__qr {
+  display: block;
+  justify-self: end;
+  width: min(100%, 300px);
+  padding: 18px;
+  border: 0;
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  cursor: zoom-in;
+  box-shadow: 0 24px 50px rgba(0, 0, 0, 0.22);
+}
+
+.reviews__qr img {
+  width: 100%;
+  max-width: 240px;
+  margin: 0 auto;
+}
+
+.reviews__qr span {
+  display: block;
+  margin-top: 10px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+@media (max-width: 900px) {
+  .showcase__card,
+  .showcase__card--wide,
+  .showcase__card--drinks {
+    grid-column: span 12;
+  }
+
+  .reviews__grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 36px;
+  }
+
+  .reviews__qr {
+    justify-self: start;
+    width: min(100%, 300px);
+  }
+}
+
+@media (max-width: 760px) {
+  .reviews__copy .btn {
+    width: 100%;
+    padding: 10px 16px;
+    white-space: normal;
+    line-height: 1.25;
+    text-align: center;
+  }
+}
+
+@media (max-width: 700px) {
+  .extras__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 1200px) {
   .brand__tag {
