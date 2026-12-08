@@ -1,0 +1,16 @@
+BEGIN:VCARD
+VERSION:3.0
+N:;Марина;;;
+FN:Марина
+ORG:Корнер «мама»
+TITLE:Хозяйка гастрономического корнера
+TEL;TYPE=CELL,VOICE:+79637621815
+ADR;TYPE=WORK:;;Открытое шоссе\, 4\, стр. 1;Москва;;;Россия
+URL:https://zznnaa-byte.github.io/mamma-pizza/codex/
+item1.URL:https://zznnaa-byte.github.io/mamma-pizza/codex/marina/
+item1.X-ABLabel:Визитка
+item2.URL:https://t.me/marusik1492
+item2.X-ABLabel:Telegram
+item3.URL:https://wa.me/79637621815
+item3.X-ABLabel:WhatsApp
+END:VCARD
